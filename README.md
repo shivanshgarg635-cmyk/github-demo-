@@ -1,5 +1,4 @@
 # github-demo-
 first repo. learning basic
 <br>   
-auther - shivansh garg
-
+auther - shivansh garg (19 year old)
